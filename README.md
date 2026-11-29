@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Whatever you can do or dream you can, begin it. Boldness has genius, power, and magic in it." — Johann Wolfgang von Goethe
+> "It takes courage to grow up and become who you really are." — E.E. Cummings
 
 <!-- README_QUOTE_END -->
 
