@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "It takes courage to grow up and become who you really are." — E.E. Cummings
+> "And now that you don't have to be perfect, you can be good." — John Steinbeck
 
 <!-- README_QUOTE_END -->
 
