@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "And now that you don't have to be perfect, you can be good." — John Steinbeck
+> "The best way out is always through." — Robert Frost
 
 <!-- README_QUOTE_END -->
 
