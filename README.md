@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "The best way out is always through." — Robert Frost
+> "It is not true that people stop pursuing dreams because they grow old, they grow old because they stop pursuing dreams." — Gabriel García Márquez
 
 <!-- README_QUOTE_END -->
 
