@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "It is not true that people stop pursuing dreams because they grow old, they grow old because they stop pursuing dreams." — Gabriel García Márquez
+> "Talent hits a target no one else can hit; Genius hits a target no one else can see." — Arthur Schopenhauer
 
 <!-- README_QUOTE_END -->
 
