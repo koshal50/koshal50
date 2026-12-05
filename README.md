@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Talent hits a target no one else can hit; Genius hits a target no one else can see." — Arthur Schopenhauer
+> "You can't cross the sea merely by standing and staring at the water." — Rabindranath Tagore
 
 <!-- README_QUOTE_END -->
 
