@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "You can't cross the sea merely by standing and staring at the water." — Rabindranath Tagore
+> "Go confidently in the direction of your dreams. Live the life you have imagined." — Henry David Thoreau
 
 <!-- README_QUOTE_END -->
 
