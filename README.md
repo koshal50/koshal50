@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Go confidently in the direction of your dreams. Live the life you have imagined." — Henry David Thoreau
+> "First say to yourself what you would be; and then do what you have to do." — Epictetus
 
 <!-- README_QUOTE_END -->
 
