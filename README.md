@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "First say to yourself what you would be; and then do what you have to do." — Epictetus
+> "Life isn't about finding yourself. Life is about creating yourself." — George Bernard Shaw
 
 <!-- README_QUOTE_END -->
 
