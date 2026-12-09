@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Life isn't about finding yourself. Life is about creating yourself." — George Bernard Shaw
+> "A goal without a plan is just a wish." — Antoine de Saint-Exupéry
 
 <!-- README_QUOTE_END -->
 
