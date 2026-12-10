@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "A goal without a plan is just a wish." — Antoine de Saint-Exupéry
+> "Keep your face always toward the sunshine - and shadows will fall behind you." — Walt Whitman
 
 <!-- README_QUOTE_END -->
 
