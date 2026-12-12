@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "It does not matter how slowly you go as long as you do not stop." — Confucius
+> "The world breaks everyone, and afterward, some are strong at the broken places." — Ernest Hemingway
 
 <!-- README_QUOTE_END -->
 
