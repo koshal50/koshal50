@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "The world breaks everyone, and afterward, some are strong at the broken places." — Ernest Hemingway
+> "The secret of getting ahead is getting started." — Mark Twain
 
 <!-- README_QUOTE_END -->
 
