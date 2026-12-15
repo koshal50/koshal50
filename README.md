@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "The secret of getting ahead is getting started." — Mark Twain
+> "And above all, watch with glittering eyes the whole world around you because the greatest secrets are always hidden in the most unlikely places." — Roald Dahl
 
 <!-- README_QUOTE_END -->
 
