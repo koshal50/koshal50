@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Judge a man by his questions rather than by his answers." — Voltaire
+> "It is good to have an end to journey toward; but it is the journey that matters, in the end." — Ursula K. Le Guin
 
 <!-- README_QUOTE_END -->
 
