@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "It is good to have an end to journey toward; but it is the journey that matters, in the end." — Ursula K. Le Guin
+> "Fairy tales are more than true: not because they tell us that dragons exist, but because they tell us that dragons can be beaten." — Neil Gaiman
 
 <!-- README_QUOTE_END -->
 
