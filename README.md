@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Fairy tales are more than true: not because they tell us that dragons exist, but because they tell us that dragons can be beaten." — Neil Gaiman
+> "In the midst of winter, I found there was, within me, an invincible summer." — Albert Camus
 
 <!-- README_QUOTE_END -->
 
