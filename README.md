@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "In the midst of winter, I found there was, within me, an invincible summer." — Albert Camus
+> "Out of suffering have emerged the strongest souls; the most massive characters are seared with scars." — Khalil Gibran
 
 <!-- README_QUOTE_END -->
 
