@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "A journey of a thousand miles begins with a single step." — Lao Tzu
+> "It is good to have an end to journey toward; but it is the journey that matters, in the end." — Ursula K. Le Guin
 
 <!-- README_QUOTE_END -->
 
