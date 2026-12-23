@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "It is good to have an end to journey toward; but it is the journey that matters, in the end." — Ursula K. Le Guin
+> "Keep your face always toward the sunshine - and shadows will fall behind you." — Walt Whitman
 
 <!-- README_QUOTE_END -->
 
