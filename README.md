@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Keep your face always toward the sunshine - and shadows will fall behind you." — Walt Whitman
+> "Be not astonished at new ideas; for it is well known to you that a thing does not therefore cease to be true because it is not accepted by many." — Baruch Spinoza
 
 <!-- README_QUOTE_END -->
 
