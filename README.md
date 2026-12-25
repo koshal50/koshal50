@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Be not astonished at new ideas; for it is well known to you that a thing does not therefore cease to be true because it is not accepted by many." — Baruch Spinoza
+> "The world breaks everyone, and afterward, some are strong at the broken places." — Ernest Hemingway
 
 <!-- README_QUOTE_END -->
 
