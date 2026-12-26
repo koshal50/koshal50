@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "The world breaks everyone, and afterward, some are strong at the broken places." — Ernest Hemingway
+> "What lies behind us and what lies before us are tiny matters compared to what lies within us." — Ralph Waldo Emerson
 
 <!-- README_QUOTE_END -->
 
