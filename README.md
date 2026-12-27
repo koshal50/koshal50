@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "What lies behind us and what lies before us are tiny matters compared to what lies within us." — Ralph Waldo Emerson
+> "Act as if what you do makes a difference. It does." — William James
 
 <!-- README_QUOTE_END -->
 
