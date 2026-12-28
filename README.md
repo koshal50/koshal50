@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Act as if what you do makes a difference. It does." — William James
+> "Plant your own gardens and decorate your own soul, instead of waiting for someone to bring you flowers." — Jorge Luis Borges
 
 <!-- README_QUOTE_END -->
 
