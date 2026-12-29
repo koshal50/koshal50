@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Plant your own gardens and decorate your own soul, instead of waiting for someone to bring you flowers." — Jorge Luis Borges
+> "Fairy tales are more than true: not because they tell us that dragons exist, but because they tell us that dragons can be beaten." — Neil Gaiman
 
 <!-- README_QUOTE_END -->
 
