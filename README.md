@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "Fairy tales are more than true: not because they tell us that dragons exist, but because they tell us that dragons can be beaten." — Neil Gaiman
+> "The world of reality has its limits; the world of imagination is boundless." — Jean-Jacques Rousseau
 
 <!-- README_QUOTE_END -->
 
