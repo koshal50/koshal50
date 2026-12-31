@@ -44,7 +44,7 @@
 
 <!-- README_QUOTE_START -->
 
-> "The world of reality has its limits; the world of imagination is boundless." — Jean-Jacques Rousseau
+> "And above all, watch with glittering eyes the whole world around you because the greatest secrets are always hidden in the most unlikely places." — Roald Dahl
 
 <!-- README_QUOTE_END -->
 
